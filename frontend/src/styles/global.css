@@ -1,0 +1,118 @@
+/* ═══════════════════════════════════════
+   PEAKGEAR 
+   ═══════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&display=swap');
+
+:root {
+
+
+  --forest:        #2F4F3A;
+  --forest-dark:   #1F3527;
+  --forest-light:  #4E6F58;
+
+
+  --moss:          #6B8E5A;
+  --moss-light:    #A5B89C;
+
+ 
+  --summit:        #D4A017;
+  --summit-light:  #F2D675;
+
+
+  --earth:         #7A6A58;
+  --earth-dark:    #5A4F42;
+
+
+  --snow:          #F6F4EF;
+  --snow-dark:     #E7E3DB;
+
+ 
+  --ink:           #1B1B17;
+  --muted:         #6F6A5F;
+  --surface:       #FFFFFF;
+
+
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body:    'Syne', sans-serif;
+  --font-mono:    'DM Mono', monospace;
+
+  --radius:       10px;
+  --radius-lg:    18px;
+  --shadow:       0 6px 30px rgba(0,0,0,0.10);
+  --shadow-lg:    0 14px 50px rgba(0,0,0,0.18);
+}
+
+/* Base */
+
+*, *::before, *::after {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+  font-family:var(--font-body);
+  background:var(--snow);
+  color:var(--ink);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+a { text-decoration:none; color:inherit; }
+button { font-family:var(--font-body); cursor:pointer; border:none; }
+img { max-width:100%; display:block; }
+
+/* Scrollbar */
+
+::-webkit-scrollbar { width:6px; }
+::-webkit-scrollbar-track { background:var(--snow-dark); }
+::-webkit-scrollbar-thumb { background:var(--forest); border-radius:3px; }
+
+/* Animations */
+
+@keyframes fadeUp {
+  from {opacity:0; transform:translateY(24px)}
+  to {opacity:1; transform:translateY(0)}
+}
+
+@keyframes spin {
+  to {transform:rotate(360deg)}
+}
+
+@keyframes pulse {
+  0%,100% {opacity:1}
+  50% {opacity:.5}
+}
+
+.fade-up {
+  animation:fadeUp .5s ease forwards;
+}
+:root {
+
+
+  --green:        #2F4F3A;
+  --green-light:  #4E6F58;
+  --green-dark:   #1F3527;
+
+
+  --moss:         #6B8E5A;
+  --moss-light:   #A5B89C;
+
+
+  --yellow:       #D4A017;
+  --yellow-light: #F2D675;
+  --yellow-dark:  #A97E12;
+
+
+  --earth:        #7A6A58;
+
+
+  --cream:        #F6F4EF;
+  --cream-dark:   #E7E3DB;
+
+  --ink:          #1B1B17;
+  --muted:        #6F6A5F;
+}
